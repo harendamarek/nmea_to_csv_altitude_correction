@@ -1,0 +1,7 @@
+v1.0 (stabilna)
+NMEA → CSV
+RTK FIX filtering
+PL-geoid2021 support
+EVRF2007-NH heights
+UTC timestamps
+audit columns retained
